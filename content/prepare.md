@@ -45,6 +45,9 @@ sudo apt install -y gdb
 ```
 ## 5.ida下载
 相信昨天听逆向的都有ida了，没有的校园网下点击链接[ida](https://alist.guetsec.cn/d/files/Tools/Re%26Pwn/IDA%20Professional%209.2.7z?sign=cSPsz2eF0ZIjbywa-c9MYL5qCVO7wMm8hA5tFqWt470=:0)
+## 6.pwngdb
+> 事先声明，群文件已经有了ida和pwndbg.deb了，由于很多人不一定会学pwn所以讲一下github怎么用，学计算机的学生都绕不开github
+![[Pasted image 20261010184150.png]]
 # 三.github的合法访问与使用
 ## 1.DNS污染
 1. 计算机靠`ip`进行通信，你访问[github](github.com)的时候实际上会**先查hosts文件，否则查询dns**
@@ -82,7 +85,11 @@ pwndbg的url:[pwndbg/pwndbg: Exploit Development and Reverse Engineering with GD
 我们是ubuntu/kail,找到amd64的.deb文件
 
 pwndbg的下载url:[pwndbg](https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg-lldb_2026.09.15_amd64.deb)
-
+## 5.下载
+![[Pasted image 20261010183319.png]]
+开发者也给了安装手册，一般来说github的相关仓库的使用，
+1. 看release/assets
+2. 看README文档官方给出的方案
 ## 5.github加速
 由于下载太慢了，我们用github加速站来
 [GitHub Proxy - GitHub 文件下载加速代理](https://github.akams.cn/)
@@ -98,15 +105,15 @@ pwndbg的下载url:[pwndbg](https://github.com/pwndbg/pwndbg/releases/download/2
 
 这里简单提一嘴，不用用https协议，不然容易timeout
 用ssh协议，这里提一嘴
-## 四.pwndbg
-### 1.pwndbg.deb的安装
+# 四.pwndbg
+## 1.pwndbg.deb的安装
 1. 使用dpkg命令来安装
 2. 先找到你下载的pwndbg.deb的路径，
 3. 执行:
    ```shell
-   dpkg -i pwndbg-lldb_2026.09.15_amd64.deb
+  dpkg -i pwndbg_2026.09.15_amd64.deb
    ```
-   ### 2.exp的调试
+   ## 2.exp的调试
 - 由于这个pwndbg.deb是打包好的，直接输入pwndbg命令就行
 ```shell
 pwndbg
@@ -116,3 +123,6 @@ pwndbg
 from pwn import *
 context.gdb_binary = 'pwndbg'
 ```
+## 3.
+成功
+![[Pasted image 20261010184325.png]]
