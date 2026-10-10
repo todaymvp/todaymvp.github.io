@@ -5,6 +5,7 @@ tags:
   - tools
   - pwn
 ---
+
 # 一.Linux环境配置
 	这个linux因为是老生常谈了，大家听课前都准备好，
 ## linux方案:
@@ -126,3 +127,31 @@ context.gdb_binary = 'pwndbg'
 ## 3.
 成功
 ![[Pasted image 20261010184325.png]]
+# 五.pwn有关入门知识
+## 1.pwn--二进制漏洞利用
+> 一般linux pwn比较简单，先从linux讲起
+	pwn的目的是有目的后利用这个漏洞来达到想要的效果
+## 2.c语言之`system`函数
+```c
+#include <stdio.h>
+#include <stdlib.h>
+
+int main() {
+    puts("pwn!");
+    system("/bin/sh");
+    return 0;
+}
+```
+
+```c
+#include <stdio.h>
+#include <stdlib.h>
+
+int main() {
+    puts("pwn!");
+    system("cat flag");
+    return 0;
+}
+```
+## 3.`/bin/sh`到底是什么
+![[Pasted image 20261010190323.png]]
