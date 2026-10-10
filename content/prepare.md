@@ -118,6 +118,7 @@ pwndbg的下载url:[pwndbg](https://github.com/pwndbg/pwndbg/releases/download/2
    ```shell
   sudo dpkg -i pwndbg_2026.09.15_amd64.deb
    ```
+   
    ## 2.exp的调试
 - 由于这个pwndbg.deb是打包好的，直接输入pwndbg命令就行
 ```shell
