@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "prepare.md",
+                "file": "pictures/prepare.md",
                 "mode": "source",
                 "source": true
               },
@@ -27,16 +27,36 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "prepare.md",
+                "file": "pictures/prepare.md",
                 "mode": "source",
-                "source": true
+                "source": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "prepare"
             }
+          },
+          {
+            "id": "04420a480e5a5510",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "my2026.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "my2026"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -237,22 +257,24 @@
       "workspaces:管理工作区布局": false
     }
   },
-  "active": "d4d71bcc876f5ed0",
+  "active": "04420a480e5a5510",
   "lastOpenFiles": [
-    "Pasted image 20261010190323.png",
-    "Pasted image 20261010184325.png",
-    "Pasted image 20261010184150.png",
-    "Pasted image 20261010183319.png",
-    "Pasted image 20261010180721.png",
-    "Pasted image 20261010175616.png",
-    "Pasted image 20261010175556.png",
-    "Pasted image 20261010174041.png",
-    "prepare.md",
-    "index.md",
-    "Pasted image 20261010173627.png",
-    "Pasted image 20261010173504.png",
-    "Pasted image 20261010173224.png",
+    "pictures/261227_16h58m23s_screenshot.png",
+    "pictures/Pasted image 20270101162000.png",
+    "pictures/0a6bd0fe20388f0321f15aec257b71ca_720.jpg",
+    "pictures/d8b3db70f4d6d1158f91faef623e92cd_720.jpg",
+    "pictures/8ec37ed7cbdccaf89001bb3d75d88eb4_720.jpg",
+    "pictures/298a5a2204d9931d49978626e9c215f2_720.jpg",
+    "pictures/5c5e367cc226226fdbaec3e74b9f42f7_720.jpg",
+    "pictures/4aba875f2080f75385c20fcf2de3254c_720.jpg",
+    "pictures/b19402892ab975958124f4feec810d62.jpg",
+    "pictures/1aa3e06b458eaecdcb6bd2e7802a6ed6_720.jpg",
+    "pictures/e6776145f92f6f345019c8a58cfe28ad_720.jpg",
     "stack_migration.md",
+    "my2026.md",
+    "2027-01-01.md",
+    "index.md",
+    "pictures/prepare.md",
     "stack/基础/函数栈帧.md",
     "stack/基础/内存地址.md",
     "stack/操作/scripts.md",
@@ -274,8 +296,6 @@
     "web/渗透.md",
     "web/信息收集.md",
     "web",
-    "stack/wrireup/32bit.md",
-    "stack/wrireup/栈溢出.md",
     "glibc_2.35",
     "gdb",
     "stack/操作",
