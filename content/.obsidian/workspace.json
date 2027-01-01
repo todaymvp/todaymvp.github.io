@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "pictures/prepare.md",
+                "file": "prepare.md",
                 "mode": "source",
                 "source": true
               },
@@ -27,7 +27,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "pictures/prepare.md",
+                "file": "prepare.md",
                 "mode": "source",
                 "source": true,
                 "backlinks": null,
@@ -274,7 +274,7 @@
     "my2026.md",
     "2027-01-01.md",
     "index.md",
-    "pictures/prepare.md",
+    "prepare.md",
     "stack/基础/函数栈帧.md",
     "stack/基础/内存地址.md",
     "stack/操作/scripts.md",
